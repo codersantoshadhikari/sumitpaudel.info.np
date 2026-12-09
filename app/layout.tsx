@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { site } from "@/lib/data";
+import { site, socials } from "@/lib/data";
 // Self-hosted fonts (no request to Google at runtime or build time)
 import "@fontsource/sora/300.css";
 import "@fontsource/sora/400.css";
@@ -57,6 +57,8 @@ const personJsonLd = {
   name: site.name,
   alternateName: site.legalName,
   url: site.url,
+  image: `${site.url}${site.photo}`,
+  sameAs: socials.map((s) => s.href),
   email: `mailto:${site.email}`,
   jobTitle: "Software Engineer",
   description: site.description,

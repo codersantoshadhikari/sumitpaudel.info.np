@@ -3,6 +3,7 @@
 import { useCallback, useState } from "react";
 import { externalLinks, footerExplore, site } from "@/lib/data";
 import Modal from "./Modal";
+import Socials from "./Socials";
 import { PrivacyContent, TermsContent } from "./LegalContent";
 
 type ModalId = "privacy-modal" | "terms-modal" | null;
@@ -28,6 +29,7 @@ export default function Footer() {
               Software Engineer, entrepreneur, digital marketing enthusiast and passionate
               traveller. Founder &amp; Director of Digital Boosting Nepal.
             </p>
+            <Socials className="footer__socials" />
           </div>
 
           <div>

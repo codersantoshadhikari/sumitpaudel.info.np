@@ -1,3 +1,4 @@
+import Image from "next/image";
 import {
   aboutTags,
   experience,
@@ -11,6 +12,7 @@ import {
   visionCards,
 } from "@/lib/data";
 import Card from "./Card";
+import Socials from "./Socials";
 import Counter from "./Counter";
 import Typewriter from "./Typewriter";
 import { ArrowRight } from "./icons";
@@ -19,9 +21,19 @@ export function Hero() {
   return (
     <section className="hero" id="home">
       <div className="hero__inner">
+        <div className="hero__avatar">
+          <Image
+            src={site.avatar}
+            alt={`${site.name} portrait`}
+            width={132}
+            height={132}
+            priority
+          />
+        </div>
+
         <span className="pill">
           <span className="pill__dot" />
-          Based in Portugal · Open to collaborations
+          {site.availability}
         </span>
 
         <h1 className="hero__title">
@@ -48,6 +60,8 @@ export function Hero() {
             Let&apos;s Connect
           </a>
         </div>
+
+        <Socials className="hero__socials" />
 
         <div className="hero__meta">
           {stats.map((s) => (
@@ -123,6 +137,15 @@ export function About() {
         </div>
 
         <aside className="facts" data-reveal>
+          <figure className="facts__photo">
+            <Image
+              src={site.photo}
+              alt={`${site.name} at his desk`}
+              width={900}
+              height={981}
+              sizes="(max-width: 1024px) 100vw, 420px"
+            />
+          </figure>
           <h4>Quick Facts</h4>
           {quickFacts.map((f) => (
             <div className="facts__row" key={f.label}>
@@ -294,6 +317,8 @@ export function Contact() {
             Digital Boosting Nepal
           </a>
         </div>
+
+        <Socials className="contact__socials" />
       </div>
     </section>
   );

@@ -9,7 +9,23 @@ export const site = {
     "Aayush Paudel (legal name: Sumit Paudel) — Software Engineer, entrepreneur, digital marketing enthusiast and passionate traveller based in Portugal. Founder of Digital Boosting Nepal.",
   email: "hello@aayushpaudel.com",
   location: "Portugal",
+  availability: "Nepal – Europe · Open to collaborations",
+  photo: "/images/aayush-paudel.webp",
+  avatar: "/images/aayush-paudel-avatar.webp",
 };
+
+export const socials = [
+  {
+    name: "Instagram",
+    handle: "@aayush_paudel07",
+    href: "https://www.instagram.com/aayush_paudel07/",
+  },
+  {
+    name: "Facebook",
+    handle: "sumitpaudel07",
+    href: "https://www.facebook.com/sumitpaudel07",
+  },
+] as const;
 
 export const navLinks = [
   { href: "#about", label: "About" },
