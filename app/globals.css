@@ -950,6 +950,9 @@ button{ font:inherit; color:inherit; background:none; border:none; cursor:pointe
 .footer__socials{ margin-top:22px; }
 
 @media (max-width:640px){
+  .socials{ gap:9px; }
+  .social{ width:40px; height:40px; border-radius:12px; }
+  .social svg{ width:18px; height:18px; }
   .hero__avatar{ width:108px; height:108px; margin-bottom:22px; }
   .hero__socials{ margin:-34px 0 48px; }
 }

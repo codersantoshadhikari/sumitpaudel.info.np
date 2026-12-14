@@ -15,16 +15,13 @@ export const site = {
 };
 
 export const socials = [
-  {
-    name: "Instagram",
-    handle: "@aayush_paudel07",
-    href: "https://www.instagram.com/aayush_paudel07/",
-  },
-  {
-    name: "Facebook",
-    handle: "sumitpaudel07",
-    href: "https://www.facebook.com/sumitpaudel07",
-  },
+  { name: "Instagram", handle: "@aayush_paudel07", href: "https://www.instagram.com/aayush_paudel07/" },
+  { name: "Facebook", handle: "sumitpaudel07", href: "https://www.facebook.com/sumitpaudel07" },
+  { name: "TikTok", handle: "@aayush_paudel07", href: "https://www.tiktok.com/@aayush_paudel07" },
+  { name: "Threads", handle: "@aayush_paudel07", href: "https://www.threads.com/@aayush_paudel07" },
+  { name: "LinkedIn", handle: "aayushpaudel07", href: "https://www.linkedin.com/in/aayushpaudel07" },
+  { name: "X", handle: "@aayush_paudel07", href: "https://x.com/aayush_paudel07" },
+  { name: "Snapchat", handle: "Aayush Paudel", href: "https://snapchat.com/t/9wA6WdwD" },
 ] as const;
 
 export const navLinks = [

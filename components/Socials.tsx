@@ -1,7 +1,23 @@
 import { socials } from "@/lib/data";
-import { FacebookIcon, InstagramIcon } from "./icons";
+import {
+  FacebookIcon,
+  InstagramIcon,
+  LinkedInIcon,
+  SnapchatIcon,
+  ThreadsIcon,
+  TikTokIcon,
+  XIcon,
+} from "./icons";
 
-const icons = { Instagram: InstagramIcon, Facebook: FacebookIcon };
+const icons = {
+  Instagram: InstagramIcon,
+  Facebook: FacebookIcon,
+  TikTok: TikTokIcon,
+  Threads: ThreadsIcon,
+  LinkedIn: LinkedInIcon,
+  X: XIcon,
+  Snapchat: SnapchatIcon,
+};
 
 /** Round social icon buttons. */
 export default function Socials({ className = "" }: { className?: string }) {
